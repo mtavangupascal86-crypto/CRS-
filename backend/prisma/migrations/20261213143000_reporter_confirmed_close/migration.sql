@@ -1,0 +1,1 @@
+ALTER TYPE "TicketActionType" ADD VALUE 'CLOSED';
