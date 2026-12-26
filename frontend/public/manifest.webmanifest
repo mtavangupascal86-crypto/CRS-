@@ -1,0 +1,17 @@
+{
+  "name": "CIVE Campus Care",
+  "short_name": "CIVE Care",
+  "description": "Ripoti changamoto za ndani na nje ya campus ya CIVE.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/cive-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
