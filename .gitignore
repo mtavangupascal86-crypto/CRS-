@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+dist/
+uploads/
+*.db
+*.db-journal
+*.log
+.DS_Store
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
